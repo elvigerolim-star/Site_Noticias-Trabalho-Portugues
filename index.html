@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Impacto Diário — Notícias</title>
+  <script src="script.js"></script>
+  <!-- Fonte -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container" id="app">
+    <!-- Header -->
+    <header class="site-header" role="banner">
+      <a href="index.html" class="logo" aria-label="Ir para a página inicial"><img></a>
+      <div class="title">
+        <h1>Impacto Diário</h1>
+        <p>Últimas notícias, análise e opinião</p>
+      </div>
+      </a>
+
+      <div class="header-actions" role="search">
+        <div class="search" aria-hidden="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="opacity:.6">
+            <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <input id="searchInput" type="search" placeholder="Buscar notícias..." aria-label="Buscar notícias" />
+        </div>
+
+        <button id="themeToggle" class="theme-toggle" title="Alternar tema" aria-pressed="false">🌞</button>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main>
+      <!-- Hero destaque -->
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-media" role="img" aria-label="Foto da notícia em destaque">
+          <img src="midias/Vacina_Russa.jpeg" alt="Imagem destaque">
+        </div>
+        <div class="hero-body">
+          <span class="kicker">Saúde</span>
+          <h2 id="heroTitle">Vacina Russa Promete Transformar o Combate ao Câncer com RNA Mensageiro</h2>
+          <div class="meta">Por Elvi Guilherme — 15 de setembro de 2025 · 12:34</div>
+          <p>
+            Pesquisadores russos anunciaram o desenvolvimento de uma vacina experimental contra o câncer baseada em
+            mRNA, inspirada nas vacinas da COVID-19. A proposta é criar doses personalizadas para cada paciente, com
+            ajuda de inteligência artificial. Os primeiros testes em humanos devem começar ainda em 2025, levantando
+            expectativa e cautela na comunidade científica.
+          </p>
+          <div style="margin-top:auto;display:flex;gap:8px;align-items:center">
+            <a class="btn" href="noticia_vacina_cancer.html">Ler mais</a>
+          </div>
+      </section>
+
+      <!-- Grid de notícias (6) -->
+      <section aria-label="Últimas notícias">
+        <div class="news-grid" id="newsGrid">
+          <!-- Card 1 -->
+          <article class="card" data-title="Policia Drogas" data-link="noticia_policia_droga.html" tabindex="0">
+            <div class="thumb"><img src="midias/Policia_luzes.jpg" alt="Economia imagem"></div>
+            <div class="card-body">
+              <div class="kicker" style="color:var(--muted);font-weight:600"><span class="kicker">Bairro</span></div>
+              <h3>Noite de tensão: denúncia anônima revela carro recheado de drogas em bairro residencial</h3>
+              <p>Cães farejadores ajudaram a polícia a localizar um carro carregado de drogas em uma garagem, após
+                denúncia de vizinhos que estranharam a movimentação noturna. Dois moradores foram apreendidos, e o caso
+                aumentou o clima de desconfiança e insegurança no bairro.</p>
+              <div class="meta">Por Matheus Henrique · 14/09/2025</div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card"
+            data-title="Mulher de 50 anos morre atropelada em faixa de pedestres em Uberaba após ser arremessada por 20 metros"
+            data-link="noticia_acidente_transito.html" tabindex="0">
+            <div class="thumb"><img src="midias/Acidente-Transito.jpg" alt="Acidente Imagem"></div>
+            <div class="card-body">
+              <div class="kicker" style="color:var(--muted);font-weight:600"><span class="kicker">Cidade</span></div>
+              <h3>
+                Mulher de 50 anos morre atropelada em faixa de pedestres em Uberaba após ser arremessada por 20 metros
+              </h3>
+              <p>
+                Uma mulher de 50 anos morreu após ser atropelada enquanto atravessava uma faixa de pedestres na Avenida
+                Leopoldino de Oliveira, em Uberaba. O impacto a arremessou por cerca de 20 metros. O caso é investigado
+                pela Polícia Civil.
+              </p>
+              <div class="meta">Por Luiz Miguel · 13/09/2025</div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card" data-title="Turismo bate recorde no Brasil ainda no primeiro trimestre" data-link="noticia_turismo.html"
+            tabindex="0">
+            <div class="thumb"><img src="midias/Imagem_Turismo.jpeg" alt="Esportes imagem"></div>
+            <div class="card-body">
+              <div class="kicker" style="color:var(--muted);font-weight:600"><span class="kicker">Turismo</span></div>
+              <h3>Turismo brasileiro bate recorde de faturamento no primeiro trimestre de 2025</h3>
+              <p>Impulsionado por eventos como o carnaval, especialmente na Bahia e no Rio de Janeiro, o setor de
+                turismo no Brasil alcançou um desempenho histórico nos primeiros três meses do ano, superando os números
+                registrados em anos anteriores e consolidando-se como um dos motores da economia nacional.</p>
+              <div class="meta">Por Lucas Emanuel· 15/09/2025</div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="Barra lateral">
+      <div class="box categories" aria-labelledby="cat">
+        <h4 id="cat"><span class="kicker-02">Editorias</span></h4>
+        <ul>
+          <li><a href="#" onclick="filterCategory('Saúde')">Saúde</a></li>
+          <li><a href="#" onclick="filterCategory('Cidade')">Cidade</a></li>
+          <li><a href="#" onclick="filterCategory('Turismo')">Turismo</a></li>
+        </ul>
+      </div>
+
+      <div class="box trending" aria-labelledby="trend">
+        <h4 id="trend"><span class="kicker-02">Em alta</span></h4>
+        <ul style="list-style:none;padding:0;margin:0">
+          <li>
+            <a href="noticia_vacina_cancer.html" style="display:flex;gap:10px;text-decoration:none;color:inherit;align-items:flex-start">
+              <div class="small-thumb"><img src="midias/Imagem_Vacina_02.jpeg" alt=""></div>
+              <div>
+                <strong>Nova vacina contra o câncer a base de mRNA</strong>
+                <div style="color:var(--muted);font-size:.85rem">Clique para mais detalhes</div>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="noticia_acidente_transito.html" style="display:flex;gap:10px;text-decoration:none;color:inherit;align-items:flex-start">
+              <div class="small-thumb"><img src="midias/Imagem_Acidente-02.jpg" alt=""></div>
+              <div>
+                <strong>Mulher morre atropelada em faixa de pedestres em Uberaba</strong>
+                <div style="color:var(--muted);font-size:.85rem">Clique para mais detalhes</div>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <footer>
+      © <span id="year"></span> Impacto Diário — Todos os direitos reservados · <span style="color:var(--muted)">Feito
+        para demonstração</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
